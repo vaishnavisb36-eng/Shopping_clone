@@ -2,7 +2,7 @@ shoes = int(input("Enter shoes price: "))
 clothes = int(input("Enter clothes price: "))
 smartphone = int(input("Enter smartphone price: "))
 watch = int(input("Enter smart watch price: "))
-
-total = shoes + clothes + smartphone + watch
+bluetooth=int(input("Enter bluetooth speaker price:"))
+total = shoes + clothes + smartphone + watch + bluetooth
 
 print("Total Purchase Amount:", total)
